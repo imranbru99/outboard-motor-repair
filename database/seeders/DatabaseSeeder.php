@@ -247,5 +247,7 @@ Assign roles on the Users resource.'],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
